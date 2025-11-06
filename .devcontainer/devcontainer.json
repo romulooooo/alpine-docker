@@ -1,0 +1,17 @@
+{
+  "name": "Alpine Dev Container",
+  "image": "mcr.microsoft.com/devcontainers/base:alpine",
+  "features": {
+    "docker-in-docker": {
+      "version": "latest"
+    }
+  },
+  "postCreateCommand": "apk add jq",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  }
+}
